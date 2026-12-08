@@ -89,5 +89,5 @@ You can propose a feature request opening an issue or a pull request.
 Here is a list of MaskPhish contributors:
 
 <a href="https://github.com/jaykali/maskphish/graphs/contributors">
-  <img src="https://contributors-img.web.app/image?repo=jaykali/maskphish" />
+  <img src=""https://contributors-img.web.app/image?repo=jaykali/maskphish" />
 </a>
